@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval' blob:; style-src 'unsafe-inline'; connect-src 'self' blob:; img-src 'self' data: blob:; media-src 'self' blob:; worker-src 'self' blob:; base-uri 'none'; form-action 'none'">
+<title>请再等五秒 · 歪可可工作室 WyCocoyo</title>
+<link rel="icon" href="data:,">
+<style>
+body{margin:0;display:grid;grid-template-rows:44px 1fr;place-items:center;height:100vh;height:100dvh;background:#120f19;color:#ffeaca;font:16px system-ui,sans-serif;overflow:hidden}
+canvas{width:min(100vw,calc((100dvh - 44px)*1.6))!important;height:auto!important;aspect-ratio:8/5;outline:none;display:block}
+main{position:fixed;inset:44px 0 0;background:#201926;text-align:center;align-content:center}
+h1{font-size:clamp(24px,5vw,42px);letter-spacing:.14em;font-weight:600}
+progress{width:min(68vw,340px);height:7px;accent-color:#ffb66d}
+p{font-size:14px;color:#decbbf}small{letter-spacing:.18em;color:#ffb66d}
+header{justify-self:stretch;padding:0 1rem;display:flex;justify-content:space-between;align-items:center;font-size:14px}
+a{color:inherit;text-decoration:none;padding:10px 0}
+a:hover{text-decoration:underline}
+</style>
+<header><a href="../../index.html">‹ 返回作品列表</a><a href="../index.html">作品介绍</a></header>
+<canvas id="unity-canvas" tabindex="0" width="960" height="600" aria-label="请再等五秒，键盘与鼠标操作"></canvas>
+<main><small>WyCocoyo</small><h1>请再等五秒</h1><progress max="1" value="0"></progress><p role="status">正在加载游戏 · 请使用电脑键盘与鼠标</p></main>
+<script src="Build/WebGL.loader.js"></script>
+<script src="start.js?v=hidpi1"></script>
+</html>

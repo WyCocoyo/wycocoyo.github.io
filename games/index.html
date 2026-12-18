@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN" class="home-root">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="歪可可工作室正在制作的独立游戏。">
+  <meta name="theme-color" content="#e5e5e2">
+  <meta property="og:title" content="看看游戏 | 歪可可工作室">
+  <meta property="og:description" content="歪可可工作室正在制作的独立游戏。">
+  <meta property="og:type" content="website">
+  <title>看看游戏 | 歪可可工作室</title>
+  <link rel="icon" type="image/png" sizes="48x48" href="../assets/favicon.png?v=official-1">
+  <link rel="stylesheet" href="../assets/site.css?v=cloth2">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @view-transition { navigation: auto; }
+    }
+  </style>
+  <script src="../assets/beans.js?v=hand-painted" defer></script>
+</head>
+<body class="home-page">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header" id="top">
+    <div class="shell header-inner">
+      <a class="brand" href="../index.html" aria-label="WyCocoyo 首页" lang="en">
+        <img class="brand-symbol" src="../assets/wycocoyo-symbol.webp?v=official-1" width="1080" height="758" alt="">
+        <img class="brand-wordmark" src="../assets/wycocoyo-wordmark.webp" width="430" height="112" alt="WyCocoyo">
+      </a>
+      <nav class="studio-nav" aria-label="主导航">
+        <a class="nav-games" aria-current="page" href="../games/index.html">看看游戏</a>
+        <a class="nav-team" href="../studio/index.html">认识歪可可</a>
+    </nav>
+    </div>
+  </header>
+
+  <main id="main" class="games shell directory">
+    <h1>看看游戏</h1>
+    <div class="game-invite open-wide-invite">
+      <img class="food-icon" src="open-wide/icon.png?v=serving-table" width="256" height="256" alt="">
+      <div>
+        <h2>张嘴，开饭！</h2>
+        <p>水果切小口，甜点留到下一关。</p>
+        <div class="play-links">
+          <a class="invite-link" href="open-wide/index.html">开始网页试玩</a>
+          <a class="itch-link" href="https://wycocoyo.itch.io/open-wide">前往 itch.io <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
+    <a class="game-invite" href="./five-seconds/index.html">
+      <span class="timer" aria-hidden="true">05</span>
+      <div>
+        <p>我们正在做的游戏</p>
+        <h2>请再等五秒</h2>
+        <span class="award-line"><span aria-hidden="true">✦</span> 2026 三教杯获奖作品 · <strong>最佳演出奖</strong></span>
+        <span class="invite-link">查看作品与试玩</span>
+      </div>
+    </a>
+    <div class="beans beans-visiting" data-room="games">
+      <noscript><img src="../assets/wycocoyo-symbol.webp?v=official-1" width="1080" height="758" alt="橘豆和绿豆"></noscript>
+      <button class="bean-touch" type="button" aria-label="和双豆打招呼" hidden></button>
+      <button class="bean-hello" type="button" hidden>来找点子？</button>
+      <span class="sr-only" role="status" id="bean-reply"></span>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <small>© 2026 WyCocoyo Studio</small>
+      <nav class="language-picker" aria-label="语言选择">
+        <span lang="zh-CN" aria-current="true">中文</span>
+        <a class="language-link" lang="en" hreflang="en" href="../en/games/index.html">English</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

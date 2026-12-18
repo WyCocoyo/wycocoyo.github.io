@@ -1,0 +1,95 @@
+.game-page {
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+  min-height: 100vh;
+}
+
+.game-page a:focus-visible, .game-page button:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 4px;
+}
+
+.game-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  width: min(100% - 3rem, 74rem);
+  min-height: 4.6rem;
+  margin-inline: auto;
+  border-bottom: 1px solid var(--line);
+}
+
+.game-home { font-size: .95rem; font-weight: 650; text-decoration: none; }
+.game-home:hover { text-decoration: underline; text-underline-offset: .3em; }
+.game-home span { margin-right: .25em; font-size: 1.4em; }
+
+.game-main {
+  display: grid;
+  justify-items: center;
+  align-items: center;
+  gap: clamp(2rem, 6vw, 6rem);
+  width: min(100% - 3rem, 74rem);
+  min-height: calc(100svh - 9.1rem);
+  margin-inline: auto;
+  padding-block: clamp(1.5rem, 4vh, 3.5rem);
+}
+
+.game-status {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  font-size: .9rem;
+}
+
+.game-status span {
+  width: .53rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--sage);
+  border: 1px solid var(--ink);
+}
+
+.game-intro h1 {
+  margin: .8rem 0 1.4rem;
+  font: 700 clamp(2.5rem, 5.45vw, 4.9rem)/1.1 var(--serif);
+  letter-spacing: -.065em;
+}
+
+.game-intro h1 span { color: var(--apricot); }
+.game-intro p:not(.game-status) { max-width: 24em; }
+.game-intro .game-note { margin-top: 1rem; }
+
+@media (max-width: 32rem) {
+  .game-header, .game-main { width: calc(100% - 2rem); }
+  .game-header { min-height: 3.7rem; }
+  .game-intro h1 { margin-bottom: .85rem; }
+  .game-intro .game-note { margin-top: .6rem; }
+}
+
+.game-awards {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:baseline;
+  gap:.25rem 1rem;
+  width:fit-content;
+  margin-bottom:1.5rem;
+  padding:.65rem 0;
+  border-block:1px solid var(--line);
+  font-size:.95rem;
+}
+.game-awards > span:first-child { flex-basis:100%; font-size:.85rem; }
+.game-awards strong { font-size:1.2rem; color:#82441e; }
+
+.play-demo {
+  display:inline-block;
+  padding:.75rem 1.5rem;
+  border:2px solid var(--ink);
+  border-radius:2rem;
+  background:var(--yellow);
+  box-shadow:0 3px var(--ink);
+  color:var(--ink);
+  text-decoration:none;
+  font-weight:700;
+}
+.play-demo:hover { background:var(--apricot); }
+.game-note { font-size:.9rem; }
